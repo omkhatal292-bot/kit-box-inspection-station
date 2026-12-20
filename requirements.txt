@@ -1,0 +1,7 @@
+ultralytics>=8.3
+depthai>=2.24
+opencv-python
+pillow
+pyserial
+pyyaml
+numpy

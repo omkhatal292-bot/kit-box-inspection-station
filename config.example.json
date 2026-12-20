@@ -1,0 +1,94 @@
+{
+  "station_name": "DEMO-STATION",
+  "camera": {
+    "ip": "127.0.0.1",
+    "width": 1920,
+    "height": 1080,
+    "fps": 15,
+    "lock_image": false,
+    "exposure_us": 2000,
+    "iso": 100,
+    "wb_kelvin": 4500,
+    "focus_mode": "fixed",
+    "manual_focus": 128,
+    "brightness": 0,
+    "contrast": 0,
+    "saturation": 0,
+    "sharpness": 1,
+    "luma_denoise": 1,
+    "chroma_denoise": 1,
+    "ae_compensation": 0
+  },
+  "model": {
+    "path": "models/KIT_B_best.pt",
+    "imgsz": 640,
+    "conf": 0.45,
+    "iou": 0.5,
+    "stretch_to_square": true,
+    "device": "auto"
+  },
+  "variant_detection": {
+    "mode": "AUTO",
+    "anchor_conf": 0.5,
+    "min_parts_for_box": 2,
+    "strong_anchor_conf": 0.8,
+    "miss_weight": 0.5,
+    "cross_weight": 0.1,
+    "min_margin": 1,
+    "smoothing": 0.4,
+    "ignore_classes": [
+      "NOT OK"
+    ],
+    "signatures": {},
+    "select": "AUTO",
+    "complete_bonus": 3
+  },
+  "roi": null,
+  "inspection": {
+    "frames_to_vote": 5,
+    "slot_tolerance": 0.2,
+    "check_slots": true
+  },
+  "trigger": {
+    "mode": "box - checked automatically when a box lies still under the camera",
+    "present_frames": 3,
+    "stable_frames": 10,
+    "absent_frames": 3,
+    "jitter": 0.04,
+    "move_new_box": 0.5
+  },
+  "printer": {
+    "mode": "file",
+    "ip": "127.0.0.1",
+    "port": 9100,
+    "check_status": false,
+    "symbology": "qr",
+    "barcode_template": "{serial}",
+    "qr_template": "{variant}|{serial}|BOX-{box_no}|{date} {time}|{station}",
+    "label_width_mm": 50,
+    "label_height_mm": 25,
+    "dpi": 203,
+    "windows_printer": "",
+    "auto_print": false
+  },
+  "tower_lamp": {
+    "enabled": false,
+    "port": "COM3",
+    "baud": 9600
+  },
+  "storage": {
+    "save_images": "none"
+  },
+  "view": {
+    "zoom": 1,
+    "pan_x": 0.5,
+    "pan_y": 0.5,
+    "follow_box": false
+  },
+  "web": {
+    "port": 5050,
+    "host": "127.0.0.1",
+    "open_browser": true,
+    "video_width": 1280
+  }
+}
